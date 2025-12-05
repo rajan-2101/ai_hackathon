@@ -1,0 +1,6 @@
+aws-cdk-lib
+constructs
+boto3
+streamlit
+requests
+reportlab

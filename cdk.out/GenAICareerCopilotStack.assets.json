@@ -1,0 +1,62 @@
+{
+  "version": "48.0.0",
+  "files": {
+    "faa95a81ae7d7373f3e1f242268f904eb748d8d0fdd306e8a6fe515a1905a7d6": {
+      "displayName": "GenAICareerCopilotStack/Custom::S3AutoDeleteObjectsCustomResourceProvider Code",
+      "source": {
+        "path": "asset.faa95a81ae7d7373f3e1f242268f904eb748d8d0fdd306e8a6fe515a1905a7d6",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-current_region-e31788a2": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "faa95a81ae7d7373f3e1f242268f904eb748d8d0fdd306e8a6fe515a1905a7d6.zip",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "79d095fe617f782882f8bec82f6cb2048b006e4aebf3a9f56be77eb9869e19c1": {
+      "displayName": "DependencyLayer/Code",
+      "source": {
+        "path": "asset.79d095fe617f782882f8bec82f6cb2048b006e4aebf3a9f56be77eb9869e19c1",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-current_region-21878a39": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "79d095fe617f782882f8bec82f6cb2048b006e4aebf3a9f56be77eb9869e19c1.zip",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "12dda39c9d27727fff5aededb1a4deaeb0a819d43ac6ee1ea113b017c5deea24": {
+      "displayName": "FaceLoginFn/Code",
+      "source": {
+        "path": "asset.12dda39c9d27727fff5aededb1a4deaeb0a819d43ac6ee1ea113b017c5deea24",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-current_region-dd2ec2d6": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "12dda39c9d27727fff5aededb1a4deaeb0a819d43ac6ee1ea113b017c5deea24.zip",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "c6f7f54015cd5107715f4ea6e71cd8ef0b6c237d7d5be18c50db582e872e030c": {
+      "displayName": "GenAICareerCopilotStack Template",
+      "source": {
+        "path": "GenAICareerCopilotStack.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-current_region-a2928841": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "c6f7f54015cd5107715f4ea6e71cd8ef0b6c237d7d5be18c50db582e872e030c.json",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}
